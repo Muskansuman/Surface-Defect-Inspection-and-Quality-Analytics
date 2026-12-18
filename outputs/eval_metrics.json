@@ -1,0 +1,17 @@
+{
+  "split": "test",
+  "weights": "runs/train/weights/best.pt",
+  "imgsz": 320,
+  "map50": 0.7425652712697048,
+  "map50_95": 0.4412576771005909,
+  "precision": 0.6890031169421628,
+  "recall": 0.7145082854896531,
+  "per_class_ap50": {
+    "crazing": 0.3563676629216039,
+    "inclusion": 0.8687118597681416,
+    "patches": 0.9384815202538372,
+    "pitted_surface": 0.826760338134249,
+    "rolled-in_scale": 0.5159087319716401,
+    "scratches": 0.9491615145687574
+  }
+}

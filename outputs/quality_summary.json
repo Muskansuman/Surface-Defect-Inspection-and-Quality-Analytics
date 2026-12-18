@@ -1,0 +1,29 @@
+{
+  "conf_threshold": 0.25,
+  "parts_inspected": 453,
+  "parts_failed": 394,
+  "parts_passed": 59,
+  "defect_rate": 0.869757174392936,
+  "first_pass_yield": 0.13024282560706402,
+  "total_defects": 777,
+  "defects_per_class": {
+    "inclusion": 186,
+    "patches": 171,
+    "pitted_surface": 159,
+    "scratches": 109,
+    "rolled-in_scale": 95,
+    "crazing": 57
+  },
+  "top_defect_classes": [
+    "inclusion"
+  ],
+  "inspection_vs_ground_truth": {
+    "defective_caught": 260,
+    "defective_escaped": 10,
+    "good_falsely_rejected": 134,
+    "good_passed": 49,
+    "escape_rate": 0.037037037037037035,
+    "false_reject_rate": 0.73224043715847,
+    "accuracy": 0.6821192052980133
+  }
+}
